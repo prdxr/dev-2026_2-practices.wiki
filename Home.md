@@ -5,5 +5,5 @@ practice 1.2 test wiki text
 # Quick Start
 ## Developer Environment
 - Windows Server 2016
-- Team Foundation Server 2018
+- Azure DevOps
 - Visual Studio 2019
